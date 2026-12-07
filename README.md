@@ -76,4 +76,4 @@ cd RAJ_PDF_FLASH-CARD
 # Output: app/build/outputs/apk/debug/app-debug.apk
 ```
 
-See [CHANGELOG.md](CHANGELOG.md) for version history.
+See [CHANGELOG.md](CHANGELOG.md) for version history..
